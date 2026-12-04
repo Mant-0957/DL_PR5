@@ -126,14 +126,6 @@ plots/
 jupyter nbconvert --to html --execute DL_PR5.ipynb --output DL_PR5.html
 ```
 
-## Video
-
-5-10 min screen + webcam recording explaining: order-blindness vs sequence awareness, the RNN
-equation and weight sharing, the four RNN types, BPTT and gradient products, vanishing vs
-exploding gradients, LSTM gates and the cell state, GRU update/reset gates, and the final
-recommendation, with a live `predict_sentiment()` demo.
-
-**Video link:** _paste your Google Drive (anyone-with-link) or unlisted YouTube URL here_
 
 ## Tools used
 
